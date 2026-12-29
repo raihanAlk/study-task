@@ -4,6 +4,64 @@
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    -/* Warna Utama: Hijau Soft & Putih */
+    --color-sage: #2f855a;
+    --color-sage-hover: #276749;
+    --color-sage-soft: #edf7f1;
+    --color-sage-tint: #d8efe2;
+    --color-sage-ring: #9ae6b4;
+
+    /* Permukaan, Teks & Garis */
+    --color-canvas: #f7faf8;
+    --color-surface: #ffffff;
+    --color-ink: #132a1e;
+    --color-muted: #5c7266;
+    --color-line: #dce8e1;
+
+    /* Feedback Tambahan */
+    --color-danger: #c53030;
+    --color-danger-hover: #9b2c2c;
+    --color-danger-soft: #fff5f5;
+
+    /* Font Kustom */
+    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+    /* Radius */
+    --radius-card: 1rem;
+    --radius-control: 0.625rem;
+    --radius-pill: 9999px;
+
+    /* Shadow Khusus Card & Button */
+    --shadow-card: 0 6px 20px -4px rgb(19 42 30 / 0.06), 0 2px 6px -1px rgb(19 42 30 / 0.04);
+    --shadow-card-hover: 0 12px 26px -6px rgb(47 133 90 / 0.12), 0 4px 10px -2px rgb(19 42 30 / 0.05);
+    --shadow-btn: 0 4px 12px -2px rgb(47 133 90 / 0.28);
+    --shadow-btn-hover: 0 6px 16px -2px rgb(39 103 73 / 0.36);
+
+    /* Durasi & Easing Interaksi */
+    --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+    --animate-fade-up: fade-up 0.35s var(--ease-smooth) both;
+    --animate-pop: pop-in 0.22s var(--ease-smooth) both;
+}
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pop-in {
+    from {
+        opacity: 0;
+        transform: scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
