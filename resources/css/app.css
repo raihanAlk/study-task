@@ -4,7 +4,7 @@
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    -/* Warna Utama: Hijau Soft & Putih */
+    /* Warna Utama: Hijau Soft & Putih */
     --color-sage: #2f855a;
     --color-sage-hover: #276749;
     --color-sage-soft: #edf7f1;

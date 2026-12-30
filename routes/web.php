@@ -9,6 +9,7 @@ Route::get('/', function () {
 
 Route::get('/ping', function() {
     return Inertia::render('ping', [
-    'message' => 'koneksi laravel inertia berhasil'
+    'message' => 'koneksi laravel inertia berhasil',
+    'timestamp' =>now()->toDateTimeString(),
     ]);
 });
