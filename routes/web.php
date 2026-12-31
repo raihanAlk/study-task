@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\taskController;
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
 
@@ -13,3 +14,8 @@ Route::get('/ping', function() {
     'timestamp' =>now()->toDateTimeString(),
     ]);
 });
+
+Route::get('/', [taskController::class, 'index'])->name('task.index');
+Route::post('/tasks', [taskController::class, 'store'])->name('task.store');
+Route::patch('/tasks/{task}', [taskController::class, 'update'])->name('task.update');
+Route::delete('tasks/{task}', [taskController::class, 'destroy'])->name('task.destroy');
